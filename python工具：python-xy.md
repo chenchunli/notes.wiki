@@ -6,4 +6,6 @@ simple functionnal programming (with MATLAB-like syntax) as well as powerful obj
 scientific projects development from the simplest script to the most sophisticated application thanks to Qt development framework and Spyder development environment,
 parallel computing on multicore/processors computers or even clusters (with Parallel Python),
 
+
+
 http://python-xy.github.io/
